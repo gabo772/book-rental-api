@@ -1,0 +1,20 @@
+# Metadatos propios del Workspace de Spring Tool Suite / Eclipse
+.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+
+# Archivos de configuración de proyectos STS / Eclipse
+.project
+.classpath
+.settings/
+
+# Carpetas de compilación (Maven y Gradle)
+target/
+build/
+.gradle/
+
+# Archivos sensibles y logs
+*.log
+.env
+application-local.yml
+application-local.properties
