@@ -97,4 +97,3 @@ Cada módulo es un proyecto Maven independiente. Desde la carpeta del módulo qu
 .\mvnw.cmd test
 ```
 
-No hay un `pom.xml` agregador en la raíz.
